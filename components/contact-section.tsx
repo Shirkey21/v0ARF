@@ -38,7 +38,7 @@ export function ContactSection() {
                 </div>
                 <div>
                   <p className="font-medium">Email</p>
-                  <p className="text-sm text-muted-foreground">quotes@arflabs.com</p>
+                  <p className="text-sm text-muted-foreground">INFO@ARFLABS.io</p>
                 </div>
               </div>
               
@@ -48,7 +48,7 @@ export function ContactSection() {
                 </div>
                 <div>
                   <p className="font-medium">Phone</p>
-                  <p className="text-sm text-muted-foreground">(555) 123-4567</p>
+                  <p className="text-sm text-muted-foreground">(833) ARF-LABS</p>
                 </div>
               </div>
               
@@ -59,8 +59,8 @@ export function ContactSection() {
                 <div>
                   <p className="font-medium">Location</p>
                   <p className="text-sm text-muted-foreground">
-                    1234 Industrial Blvd, Suite 100<br />
-                    San Diego, CA 92101
+                    14260 Carlson Circle, Suite K10<br />
+                    Tampa, Fl 33626
                   </p>
                 </div>
               </div>
