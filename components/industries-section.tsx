@@ -44,8 +44,6 @@ export function IndustriesSection() {
             </p>
             
             <div className="mt-8 flex flex-wrap gap-3">
-              {["ISO 9001 Certified", "AS9100 Compliant", "ITAR Registered"].map((cert) => (
-                <span 
                   key={cert}
                   className="inline-flex items-center rounded-full border border-border bg-secondary/50 px-3 py-1 text-xs font-medium text-muted-foreground"
                 >
